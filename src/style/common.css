@@ -1,0 +1,35 @@
+:root {
+    --textColor: #191919;
+    --textColor2: #474747;
+    --textColor3: #303030;
+    --textColor4: #a3a3a3;
+    --textColor5: #8C8C8C;
+
+    --purple: #6A0BFF;
+    --brand: #5533ff;
+    --footer: #18003e;
+    --white: #fff;
+    --background: #f4f4f4;
+    --gray: #f8f8f8;
+    --gray2: #e8e8e8;
+    --border: #bababa;
+    --footerBorder: #E6E6E61A;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+}
+
+body {
+    font-family: "Manrope", sans-serif;
+    color: var(--textColor);
+    background-color: var(--background);
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+

@@ -1,0 +1,46 @@
+.question-detail__sidebar {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex: 1;
+  top: 20px;
+  gap: 24px;
+  padding: 24px;
+  background-color: var(--white);
+  border-radius: 24px;
+}
+.sidebar-meta__item {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.question-detail__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-right: 48px;
+}
+.question-detail__keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.filter__close {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .question-detail__sidebar {
+    display: none;
+  }
+
+  .filter__close {
+    display: flex;
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

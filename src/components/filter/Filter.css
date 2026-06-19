@@ -1,0 +1,90 @@
+.filter {
+    padding: 24px 24px;
+}
+
+.filter__search {
+    margin-bottom: 24px;
+    border: 1px solid var(--gray2);
+    border-radius: 68px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13.5px 24px;
+
+}
+
+.filter__search-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.filter__input {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    border: none;
+    outline: none;
+    width: 100%;
+    flex: 1;
+}
+
+.filter__tag {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 12px;
+}
+
+.filter__tag:hover {
+    border: 1px solid #6A0BFF
+}
+
+.filter__tag:active {
+    transform: scale(0.95);
+}
+
+.filter__tag-icon {
+    margin-right: 5.5px;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.filter__close {
+    display: none;
+}
+
+.filter__tag--active {
+    background-color: var(--purple);
+    color: var(--white);
+}
+
+.filter__loading {
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 1024px) {
+    .filter {
+        padding: 16px 16px;
+        margin-top: 44px;
+    }
+
+    .filter__search {
+        border-radius: 0px;
+    }
+
+    .filter__close {
+        display: block;
+        position: absolute;
+        top: 17px;
+        right: 17px;
+        z-index: 10;
+    }
+
+    .filter__close img {
+        width: 20px;
+        height: 20px;
+    }
+}

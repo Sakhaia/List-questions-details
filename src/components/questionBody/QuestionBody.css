@@ -1,0 +1,26 @@
+.question-card__body {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 24px;
+}
+
+
+
+.question-content {
+    padding: 24px 0;
+}
+
+.question-text {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 140%;
+    color: var(--textColor2);
+}
+
+
+@media (max-width: 360px) {
+    .question-text {
+        line-height: 130%;
+    }
+}

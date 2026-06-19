@@ -1,0 +1,33 @@
+.question-card__body-item {
+  display: flex;
+  align-items: center;
+  background-color: var(--gray);
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin-right: 40px;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 120%;
+}
+
+.question-card__body-label {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 120%;
+}
+
+.question-card__badge {
+  margin-left: 12px;
+  padding: 2px 4px;
+  background-color: var(--purple);
+  border-radius: 4px;
+  color: var(--white);
+}
+
+@media (max-width: 360px) {
+  .question-card__body-item {
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 120%;
+  }
+}

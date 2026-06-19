@@ -1,0 +1,65 @@
+.question-answer {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--white);
+  border-radius: 24px;
+  padding: 24px;
+  gap: 20px;
+  margin-top: 20px;
+}
+.question-answer__label {
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.question-answer.collapsed {
+  max-height: 785px;
+  overflow: hidden;
+  position: relative;
+}
+
+.question-answer__overlay {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end; /* Кнопка внизу overlay */
+  position: absolute;
+  /* Учитываем padding родителя (24px) */
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  height: 80px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #ffffff 70%);
+  /* Убираем лишние padding внутри overlay */
+  padding: 0;
+}
+.question-answer__expand-btn {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 8px 0px;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  color: var(--text);
+  transition: all 0.2s ease;
+}
+
+.question-answer__collapse-btn {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 8px 16px;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  color: var(--text);
+  margin: 0 auto;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.question-answer__collapse-btn img {
+  transform: rotate(180deg);
+}

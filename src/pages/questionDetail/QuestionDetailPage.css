@@ -1,0 +1,28 @@
+.question-detail__layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.question-detail {
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+}
+
+.question-detail__btn {
+  display: flex;
+  align-items: center;
+  width: 80px;
+  height: 27px;
+  gap: 4px;
+}
+
+.question-detail__btn img {
+  margin: 3px 5px;
+}
+
+.question-detail__btn span {
+  color: var(--purple);
+}
+

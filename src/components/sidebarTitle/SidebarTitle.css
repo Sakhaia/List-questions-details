@@ -1,0 +1,11 @@
+.question-detail__sidebar-group {
+    display: flex;
+  flex-direction: column;
+}
+.sidebar-meta__title{
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 120%;
+  color: var(--textColor2);
+  margin-bottom: 8px;
+}

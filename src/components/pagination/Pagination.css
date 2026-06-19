@@ -1,0 +1,47 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: auto;
+    gap: 10px;
+}
+
+.pagination__arrow {
+    border: 1px solid var(--purple);
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagination__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 120%;
+}
+
+.pagination__btn--active {
+    background-color: var(--purple);
+    border-radius: 3px;
+    color: var(--white);
+    padding: 2px 6px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 150%;
+}
+
+.pagination__dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--textColor);
+    font-size: 18px;
+    margin-bottom: 10px;  
+}

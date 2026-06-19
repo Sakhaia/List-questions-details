@@ -1,0 +1,22 @@
+.question-detail__skill-tag {
+  display: flex;
+  align-items: center;
+  border: 1px solid #6a0bff;
+  padding: 6px 12px;
+  border-radius: 12px;
+}
+
+.question-detail__skill-tag:hover {
+  background-color: #6a0bff;
+  color: var(--white);
+}
+
+.question-detail__skill-tag:active {
+  transform: scale(0.95);
+}
+.question-detail__skill-icon {
+  margin-right: 5.5px;
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}

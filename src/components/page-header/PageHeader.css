@@ -1,0 +1,71 @@
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 0.5px solid #E8E8E8;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+}
+
+.page-title {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 120%;
+    flex-shrink: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.page-filter-btn {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .page-filter-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: none;
+        margin-left: 15px;
+    }
+
+    .page-filter-btn img {
+        width: 36px;
+        height: 36px;
+    }
+
+}
+
+@media (max-width: 360px) {
+    .page-title {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 120%;
+    }
+
+    .page-filter-btn {
+        display: none;
+    }
+
+    .question-card__title {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 130%;
+    }
+
+    .question-card__meta-item {
+        font-weight: 600;
+        font-size: 12px;
+        line-height: 120%;
+    }
+
+    .question-card {
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+
+    .question-text {
+        line-height: 130%;
+    }
+}

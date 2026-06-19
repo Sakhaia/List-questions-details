@@ -1,0 +1,121 @@
+.footer {
+    background-color: var(--footer);
+    border-radius: 20px 20px 0 0;
+    padding-top: 30px;
+    padding-bottom: 17px;
+    width: 100%;
+}
+
+.footer__top {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 35px;
+    border-bottom: 1px solid var(--footerBorder);
+}
+
+.footer__logo {
+    margin-bottom: 30px;
+}
+
+.footer__logo img {
+    display: block;
+    width: 99px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.footer__slogan {
+    margin-bottom: 16px;
+    color: var(--white);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 127%;
+
+
+}
+
+.footer__description {
+    color: var(--textColor5);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 127%;
+}
+
+.footer__bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__bottom-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 19px;
+    color: var(--textColor5);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 127%;
+}
+
+.footer__link {
+    color: inherit;
+}
+
+.footer__social-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer__social-link img {
+    display: block;
+    width: 28px;
+    height: 28px;
+}
+
+@media (max-width: 360px) {
+    .footer__bottom {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .footer__bottom-row:first-child {
+        order: 1;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        margin-top: 0;
+        flex-wrap: wrap;
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .footer__bottom-row:first-child {
+        order: 1;
+        justify-content: center;
+        margin-top: 0;
+    }
+
+    .footer__bottom-row:last-child {
+        order: 2;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin-top: 0;
+    }
+
+    .footer__social-text {
+        order: 2;
+        text-align: center;
+    }
+
+    .footer__social-icons {
+        order: 1;
+        justify-content: center;
+    }
+}

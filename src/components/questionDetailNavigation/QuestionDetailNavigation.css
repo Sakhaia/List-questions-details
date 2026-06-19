@@ -1,0 +1,32 @@
+.question-navigation{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--white);
+  border-radius: 24px;
+  margin-top: 20px;
+}
+.question-navigation__btn{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  padding: 15px 17px;
+  margin: 16px 0;
+  border-radius: 8px;
+  color: var(--text);
+}
+
+.question-navigation__btn:hover {
+  background-color: var(--background);
+}
+
+.question-navigation__btn img {
+  width: 24px;
+  height: 24px;
+}
+
+.question-navigation__btn span {
+  font-weight: 500;
+  font-size: 16px;
+}
